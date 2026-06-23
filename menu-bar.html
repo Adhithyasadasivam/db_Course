@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University Website</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+body{
+background:#f4f6f8;
+}
+
+header{
+background:#7a0026;
+color:#fff;
+padding:15px;
+}
+.header-container{
+display:flex;
+align-items:center;
+}
+.logo{
+
+width:80px;
+height:80px;
+background:#fff;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:5px;
+margin-right:15px;
+}
+.logo img{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+.title h1{
+font-size:24px;
+}
+.title p{
+font-size:14px;
+}
+
+.main-nav{
+background:#990033;
+}
+.menu{
+list-style:none;
+display:flex;
+justify-content:center;
+}
+.menu > li{
+position:relative;
+}
+.menu > li > a{
+
+display:block;
+padding:15px 22px;
+color:#fff;
+text-decoration:none;
+font-size:15px;
+font-weight:500;
+}
+.menu > li > a:hover{
+background:#660022;
+}
+
+.submenu{
+list-style:none;
+position:absolute;
+top:100%;
+left:0;
+background:#990033;
+min-width:200px;
+display:none;
+z-index:1000;
+}
+.submenu li a{
+display:block;
+padding:12px 15px;
+color:#fff;
+text-decoration:none;
+font-size:14px;
+}
+.submenu li a:hover{
+background:#660022;
+}
+.dropdown:hover .submenu{
+display:block;
+}
+
+.container{
+width:90%;
+margin:30px auto;
+}
+.card{
+background:#fff;
+padding:20px;
+border-radius:6px;
+box-shadow:0 2px 6px rgba(0,0,0,0.15);
+margin-bottom:20px;
+}
+.card h2{
+color:#7a0026;
+margin-bottom:10px;
+}
+
+footer{
+background:#7a0026;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:900px){
+.menu{
+flex-direction:column;
+align-items:center;
+}
+.submenu{
+position:static;
+}
+}
+</style>
+
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="header-container">
+<div class="logo">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwi4uWe1OrgGGr
+vWaZZCFz1LkDai9MMf95Q&s" alt="University Logo">
+</div>
+<div class="title">
+<h1>Anna University</h1>
+<p>Government University | Established 1978</p>
+</div>
+</div>
+</header>
+<!-- MENU BAR -->
+<nav class="main-nav">
+<ul class="menu">
+<li><a href="#">Home</a></li>
+<li class="dropdown">
+<a href="#">About Us</a>
+<ul class="submenu">
+<li><a href="#">History</a></li>
+<li><a href="#">Vision & Mission</a></li>
+<li><a href="#">Administration</a></li>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#">Academics</a>
+<ul class="submenu">
+<li><a href="#">Courses</a></li>
+<li><a href="#">Departments</a></li>
+<li><a href="#">Syllabus</a></li>
+</ul>
+
+</li>
+<li class="dropdown">
+<a href="#">Examinations</a>
+<ul class="submenu">
+<li><a href="#">Time Table</a></li>
+<li><a href="#">Results</a></li>
+<li><a href="#">Notifications</a></li>
+</ul>
+</li>
+<li><a href="#">Research</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+<!-- CONTENT -->
+<div class="container">
+<div class="card">
+<h2>Welcome to Anna University</h2>
+<p>
+Anna University is committed to excellence in teaching,
+research, and innovation.
+The university offers high-quality education and promotes
+academic growth.
+</p>
+</div>
+<div class="card">
+<h2>Latest Updates</h2>
+<p>
+• Semester examination schedule released<br>
+• Online admission portal opened<br>
+• Research grant applications invited
+</p>
+</div>
+</div>
+<!-- FOOTER -->
+<footer>
+
+© 2026 Anna University | All Rights Reserved
+</footer>
+</body>
+</html>

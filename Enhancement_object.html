@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let array1=[45,56,78,90]
+        let [,,var2,var3]=array1;
+        //console.log(var1)
+        console.log(var2)
+        console.log(var3)
+
+
+let obj={
+    roll:45,
+    fname:"Adhii"
+}
+
+let {roll,fname}=obj;
+console.log(roll)
+console.log(fname)
+
+let obj1={
+    s_roll:75,
+    age:25,
+    fullname:{
+        firstname:"aadhii",
+        lastname:"putta"
+    }
+}
+
+let{s_roll,age,fullname:{firstname=value,lastname=value}}=obj1
+console.log(s_roll)
+console.log(age)
+console.log(firstname)
+console.log(lastname)
+/* object enhancement -> variable to object*/
+var st_roll=57;
+var s_age=22;
+var s_firstname="aadhi"
+var s_lastname="putta"
+let obj2={st_roll,s_age,s_firstname,s_lastname}
+console.log(obj2)
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

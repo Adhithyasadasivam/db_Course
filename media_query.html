@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width , initial-scale=1.0">
+<title>Responsive Image Columns</title>
+
+<style>
+
+.sec_container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.img_holders{
+width:21%;
+padding:2%;
+box-sizing:border-box;
+text-align:center;
+}
+
+.img_holders img{
+width:100%;
+height:auto;
+border-radius:8px;
+}
+
+/* Medium Screen */
+@media screen and (min-width:992px) and (max-width:1200px){
+.img_holders{
+width:29%;
+box-shadow:1px 2px 2px 2px gray;
+}
+h2 {
+    color: green;
+}
+}
+@media screen and (min-width:672px) and (max-width:990px){
+    .sec_h{
+        text-align: left;
+    }
+.img_holders{
+width:45%;
+margin: 1%;
+box-shadow:1px 2px 2px 2px rgb(128,0,255);
+}
+h2 {
+    color: red;
+}
+.img_holders img{
+    filter: invert(1);
+}
+}
+@media screen and (min-width:560px) and (max-width:768px) {
+    .img_holders{
+        width: 95%;
+
+    }
+    .img_holders img{
+        clip-path: circle();
+    }
+}
+@media screen and (min-resolution:2dppx) 
+{
+    .sec_container{
+        display: block;
+    }
+    
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="sec_container">
+
+<div class="img_holders">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyd1FWRKwZkW3dOhc_DW32RuvGnffoZwgX8g&s">
+<h2>Column 1</h2>
+</div>
+
+<div class="img_holders">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyd1FWRKwZkW3dOhc_DW32RuvGnffoZwgX8g&s">
+<h2>Column 2</h2>
+</div>
+
+<div class="img_holders">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyd1FWRKwZkW3dOhc_DW32RuvGnffoZwgX8g&s">
+<h2>Column 3</h2>
+</div>
+
+<div class="img_holders">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyd1FWRKwZkW3dOhc_DW32RuvGnffoZwgX8g&s">
+<h2>Column 4</h2>
+</div>
+
+</section>
+<div class="img-">
+
+</div>
+</body>
+</html>

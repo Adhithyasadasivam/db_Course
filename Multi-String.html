@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Template Literal</title>
+<script>
+
+var f_name = "aadhi";
+var lastname = "putta";
+var a = 10;
+var b = 23;
+function sum(x, y) {
+return x + y;
+}
+// Template literal
+let greet = `welcome ${f_name} ${lastname}
+to ${sum(56,45)} my world ${a * b}`;
+console.log(greet);
+
+// Tagged template
+function tagg(arr) {
+console.log(`welcome ${arr[0]}`);
+}
+tagg`puttu hello good`;
+
+let elcome = "HELLO";
+let name = "Aadhii";
+function Taggeda(arr, str1, str2) {
+console.log(`${arr[0]} ${str1 || ""} ${arr[1] || ""} ${str2 ||
+""} ${arr[2] || ""} ${arr[3] || ""}`);
+}
+Taggeda`Hello welcome to the world`;
+Taggeda`Hello ${name} welcome ${elcome} to the world`;
+Taggeda`Hello welcome ${name} ${elcome} to ${name} the world`;
+
+console.log(`Hello \n World \n &$ @ ()Welcome \t back! `);
+
+var rawText = String.raw`Hello \n World \n &$ @ ()Welcome \t
+back! `;
+console.log(rawText);
+</script>
+</head>
+<body>
+<pre>
+welcome
+function sum(){
+return("welcome")
+}
+to
+my world
+</pre>
+</body>
+</html>

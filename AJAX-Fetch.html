@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>API Fetch</title>
+</head>
+<body>
+<div class="details">
+<table border="2" id="draggable">
+<tr>
+<td>Fullname</td>
+<td><span id="fullname"></span></td>
+<td><button id="">edit</button></td>
+</tr>
+<tr>
+<td>ID</td>
+<td><span id="age"></span></td>
+</tr>
+<tr>
+<td>Login</td>
+<td><span id="login"></span></td>
+</tr>
+<tr>
+<td>Location</td>
+<td><span id="location"></span></td>
+</tr>
+<tr>
+<td>Company</td>
+
+<td><span id="company"></span></td>
+</tr>
+</table>
+</div>
+<script>
+// GitHub API
+fetch("https://api.github.com/users/octocat")
+.then(res => res.json())
+.then(data => {
+document.querySelector("#fullname").innerText = data.name;
+document.querySelector("#age").innerText = data.id;
+document.querySelector("#company").innerText = data.company;
+document.querySelector("#login").innerText = data.login;
+document.querySelector("#location").innerText = data.location;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<script>
+const obj={
+roll:1,
+student_name:"aadhi",
+student_lastname:"putta",
+fullName: function() {
+return this.student_name + " " + this.student_lastname;
+}
+}
+
+obj.age=23;
+console.log(obj);
+var1="dtrrtfg"
+obj.roll=1;
+console.log(obj.roll);
+alert(obj.student_name);
+document.write(obj.roll);
+console.log(obj["roll"]);
+console.log(obj.fullName());
+let array1=[1,"aadhi",true,null]
+console.log(array1["1"])
+
+array1["1"]="aadhi";
+array1["6"]=1;
+console.log(array1);
+for (i=0;i<array1.length;i++){
+console.log(array1[i]);
+}
+let array2= new Array("puttu",23,true)
+console.log(array2);
+</script>
+</head>
+<body>
+<p id="demo">
+</p>
+<script>
+document.getElementById("demo").innerText=array1;
+</script>
+</body>
+</html>
+

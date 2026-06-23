@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University Website</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+body{
+background:#f4f6f8;
+}
+
+header{
+background:#7a0026;
+color:#fff;
+padding:15px;
+}
+.header-container{
+display:flex;
+align-items:center;
+}
+.logo{
+
+width:80px;
+height:80px;
+background:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:5px;
+margin-right:15px;
+}
+.logo img{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+.title h1{
+font-size:24px;
+}
+.title p{
+font-size:14px;
+}
+
+nav{
+background:#990033;
+}
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+}
+nav ul li{
+position:relative;
+}
+nav ul li a{
+
+display:block;
+padding:14px 20px;
+color:#fff;
+text-decoration:none;
+}
+nav ul li a:hover{
+background:#660022;
+}
+nav ul li ul{
+position:absolute;
+top:100%;
+left:0;
+background:#990033;
+display:none;
+min-width:180px;
+z-index:99;
+}
+nav ul li ul li a{
+padding:12px;
+}
+nav ul li:hover ul{
+display:block;
+}
+
+.section-title{
+text-align:center;
+padding:25px;
+font-size:24px;
+font-weight:bold;
+}
+
+.campus-container{
+display:flex;
+justify-content:center;
+
+gap:20px;
+padding:0 40px 30px;
+}
+.campus-card{
+background:#fff;
+width:220px;
+border-radius:10px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 4px 8px rgba(0,0,0,0.15);
+}
+.campus-card img{
+width:100%;
+height:140px;
+object-fit:cover;
+}
+.campus-card p{
+padding:10px;
+font-weight:bold;
+}
+
+.info-section{
+display:flex;
+gap:20px;
+padding:20px 40px;
+}
+.info-box{
+background:#fff;
+flex:1;
+padding:15px;
+border-radius:8px;
+}
+.info-header{
+display:flex;
+
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid red;
+padding-bottom:8px;
+font-weight:bold;
+}
+.view-btn{
+background:orange;
+color:#fff;
+padding:5px 10px;
+border-radius:4px;
+font-size:12px;
+text-decoration:none;
+}
+.event{
+display:flex;
+gap:10px;
+margin-top:15px;
+}
+.date-box{
+background:#002855;
+color:#fff;
+padding:10px;
+border-radius:4px;
+text-align:center;
+min-width:60px;
+}
+.date-box span{
+display:block;
+font-size:12px;
+}
+.event-text{
+font-size:14px;
+}
+
+.button-row{
+display:flex;
+justify-content:center;
+gap:15px;
+padding:30px;
+}
+.action-btn{
+padding:15px 20px;
+color:#fff;
+font-weight:bold;
+border-radius:6px;
+font-size:14px;
+text-align:center;
+}
+.red{background:#c62828;}
+.blue{background:#0288d1;}
+.purple{background:#6a1b9a;}
+.orange{background:#ff3d00;}
+
+.stats{
+background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+background-size:cover;
+padding:40px 20px;
+color:#fff;
+}
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+.stat-box{
+
+text-align:center;
+}
+.stat-box h1{
+color:#00e5ff;
+font-size:36px;
+}
+.stat-box p{
+font-size:14px;
+}
+
+footer{
+background:#7a0026;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:900px){
+nav ul,
+.campus-container,
+.info-section,
+.button-row{
+flex-direction:column;
+align-items:center;
+}
+.stats-grid{
+grid-template-columns:repeat(2,1fr);
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="header-container">
+<div class="logo">
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwi4uWe1OrgGGr
+vWaZZCFz1LkDai9MMf95Q&s" alt="University Logo">
+</div>
+<div class="title">
+<h1>Anna University</h1>
+<p>Government University | Established 1978</p>
+</div>
+</div>
+</header>
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li>
+<a href="#">About</a>
+<ul>
+<li><a href="#">History</a></li>
+<li><a href="#">Vision</a></li>
+</ul>
+</li>
+<li>
+<a href="#">Academics</a>
+<ul>
+<li><a href="#">Courses</a></li>
+<li><a href="#">Departments</a></li>
+</ul>
+</li>
+<li><a href="#">Examinations</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+<!-- CAMPUSES -->
+<div class="section-title">University Campuses</div>
+<div class="campus-container">
+
+<div class="campus-card">
+<img
+src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914">
+<p>CEG Campus</p>
+</div>
+<div class="campus-card">
+<img
+src="https://images.unsplash.com/photo-1562774053-701939374585">
+<p>MIT Campus</p>
+</div>
+<div class="campus-card">
+<img
+src="https://images.unsplash.com/photo-1576495199011-eb94736d05d6">
+<p>ACT Campus</p>
+</div>
+<div class="campus-card">
+<img
+src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f">
+<p>SAP Campus</p>
+</div>
+</div>
+<!-- NEWS / RECRUITMENT / TENDER -->
+<div class="info-section">
+<div class="info-box">
+<div class="info-header">
+<span>NEWS & EVENTS</span>
+<a href="#" class="view-btn">View More</a>
+</div>
+<div class="event">
+<div class="date-box">31<span>JAN 2026</span></div>
+<div class="event-text">PG Certification Programme in
+Financial Analytics</div>
+</div>
+</div>
+<div class="info-box">
+<div class="info-header">
+<span>RECRUITMENTS</span>
+
+<a href="#" class="view-btn">View More</a>
+</div>
+<div class="event">
+<div class="event-text">Teaching Fellow – Shortlisted
+Candidates</div>
+</div>
+</div>
+<div class="info-box">
+<div class="info-header">
+<span>TENDER</span>
+<a href="#" class="view-btn">View More</a>
+</div>
+<div class="event">
+<div class="date-box">06<span>FEB 2026</span></div>
+<div class="event-text">Tender Notice No.04 – Civil
+Works</div>
+</div>
+</div>
+</div>
+<!-- BUTTONS -->
+<div class="button-row">
+<div class="action-btn red">TANCET / CEETA-PG 2025</div>
+<div class="action-btn blue">Teaching Fellow (Tamil)</div>
+<div class="action-btn purple">Student Feedback</div>
+<div class="action-btn orange">Grievance Redressal</div>
+</div>
+<!-- STATS -->
+<div class="stats">
+<div class="stats-grid">
+<div class="stat-box"><h1>494</h1><p>Affiliated Colleges</p></div>
+<div class="stat-box"><h1>16</h1><p>Constituent Colleges</p></div>
+<div class="stat-box"><h1>84</h1><p>UG Programmes</p></div>
+<div class="stat-box"><h1>171</h1><p>PG Programmes</p></div>
+<div class="stat-box"><h1>4845</h1><p>UG Subjects</p></div>
+<div class="stat-box"><h1>9690</h1><p>PG Subjects</p></div>
+<div class="stat-box"><h1>2261</h1><p>Ph.D (CEG/MIT)</p></div>
+
+<div class="stat-box"><h1>13247</h1><p>Ph.D (Affiliated)</p></div>
+</div>
+</div>
+<!-- FOOTER -->
+<footer>
+© 2026 Anna University | All Rights Reserved
+</footer>
+</body>
+</html>

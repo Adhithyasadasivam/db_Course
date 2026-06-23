@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anna University</title>
+<style>
+body{
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #cfd8dc;
+background-image:
+url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+
+header{
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 90px;
+background-color: rgba(0, 51, 102, 0.95);
+color: white;
+display: flex;
+align-items: center;
+
+padding: 0 20px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+z-index: 1000;
+}
+.logo{
+width: 60px;
+height: 60px;
+margin-right: 15px;
+}
+.header-text h2,
+.header-text p{
+margin: 0;
+}
+.spacer{
+height: 100px;
+}
+nav{
+position: sticky;
+top: 90px;
+height: 50px;
+background-color: #003366;
+display: flex;
+justify-content: center;
+align-items: center;
+box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+nav a{
+color: white;
+text-decoration: none;
+margin: 0 20px;
+font-weight: bold;
+}
+nav a:hover{
+text-decoration: underline;
+
+}
+.main-grid{
+display: grid;
+grid-template-columns: 260px 1fr;
+gap: 20px;
+width: 90%;
+margin: 30px auto;
+}
+
+.sidebar{
+position: relative;
+height: 500px;
+padding: 20px;
+border-radius: 8px;
+background-color: rgba(255,255,255,0.95);
+overflow-y: auto;
+box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+.notice{
+position: absolute;
+top: 15px;
+right: 15px;
+background-color: #cc0000;
+color: white;
+padding: 6px 12px;
+border-radius: 4px;
+font-size: 13px;
+font-weight: bold;
+}
+.sidebar h3{
+margin-top: 50px;
+border-bottom: 2px solid #003366;
+padding-bottom: 5px;
+color: #003366;
+}
+
+.sidebar ul{
+list-style: none;
+padding: 0;
+}
+.sidebar ul li{
+margin: 10px 0;
+}
+.sidebar ul li a{
+text-decoration: none;
+color: #003366;
+font-weight: bold;
+}
+.sidebar ul li a:hover{
+color: #cc0000;
+text-decoration: underline;
+}
+.content{
+min-height: 500px;
+padding: 20px;
+border-radius: 8px;
+background-color: rgba(255,255,255,0.95);
+background-image:
+url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b");
+background-size: cover;
+background-position: center;
+box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.card-grid{
+display: grid;
+grid-template-columns: repeat(3, 200px);
+gap: 20px;
+margin-top: 20px;
+}
+
+.card{
+height: 140px;
+background-color: #003366;
+color: white;
+text-align: center;
+line-height: 140px;
+border-radius: 6px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+footer{
+height: 60px;
+background-color: #003366;
+color: white;
+text-align: center;
+line-height: 60px;
+margin-top: 30px;
+box-shadow: 0 -4px 8px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+<body>
+<header>
+<img
+src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwi4uWe1OrgGGr
+vWaZZCFz1LkDai9MMf95Q&s"
+alt="Anna University Logo"
+class="logo">
+<div class="header-text">
+<h2>Anna University</h2>
+<p>Coimbatore – 641062</p>
+</div>
+</header>
+<div class="spacer"></div>
+<nav>
+<a href="#">Home</a>
+<a href="#">About AU</a>
+
+<a href="#">Departments</a>
+<a href="#">Admissions</a>
+<a href="#">Contact</a>
+</nav>
+<div class="main-grid">
+<!-- QUICK LINKS -->
+<aside class="sidebar">
+<div class="notice">NOTICE</div>
+<h3>Quick Links</h3>
+<ul>
+<li><a href="#">Examinations</a></li>
+<li><a href="#">Results</a></li>
+<li><a href="#">Academic Calendar</a></li>
+<li><a href="#">Research</a></li>
+<li><a href="#">Affiliated Colleges</a></li>
+<li><a href="#">Library</a></li>
+</ul>
+</aside>
+<!-- CONTENT -->
+<section class="content">
+<h2>Welcome to Anna University</h2>
+<div class="card-grid">
+<div class="card">Engineering</div>
+<div class="card">Technology</div>
+<div class="card">Architecture</div>
+</div>
+</section>
+</div>
+<footer>
+© 2026 Anna University | HTML & CSS
+</footer>
+</body>
+</html>

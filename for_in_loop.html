@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loop </title>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+// Object
+const obj = {
+roll: 1,
+student_name: "aadhi",
+student_lastname: "sada",
+fullName: function () {
+return this.student_name + " " + this.student_lastname;
+}
+};
+let var1 = obj.roll;
+console.log("Roll:", var1);
+console.log("----- for...in (Object) -----");
+for (let i in obj) {
+console.log(i + " : " + obj[i]);
+}
+// Array
+let array1 = [23, "aadhi", true, null];
+console.log("----- for...of (Array) -----");
+for (let value of array1) {
+console.log(value);
+}
+// String
+let string1 = "javaSCRIPT";
+console.log("----- for...of (String) -----");
+for (let char of string1) {
+console.log(char);
+}
+// Display in page
+document.getElementById("demo").innerText =
+
+"Check console for loop outputs.\nFull Name: " + obj.fullName();
+});
+</script>
+</head>
+<body>
+<h2>JavaScript Loop Demo</h2>
+<p id="demo"></p>
+</body>
+</html>

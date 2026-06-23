@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate CSS Image Gallery</title>
+<style>
+/* ===============================
+ROOT VARIABLES
+=================================*/
+:root {
+--primary-bg: #0f2027;
+--secondary-bg: #203a43;
+--accent-color: #00d2ff;
+}
+/* ===============================
+BODY BACKGROUND
+=================================*/
+body {
+margin: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+/* Background Color */
+background-color: var(--primary-bg);
+/* Background Gradient */
+background: linear-gradient(rgba(15,32,39,0.8), rgba(32,58,67,0.8)),
+url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+background-size: cover;
+
+background-position: center;
+background-attachment: fixed;
+color: white;
+padding-bottom: 100px;
+}
+h1, h2 {
+text-align: center;
+margin-top: 40px;
+}
+/* ===============================
+GRID SYSTEM
+=================================*/
+.grid-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+padding: 40px;
+max-width: 1200px;
+margin: 0 auto;
+}
+/* ===============================
+CARD DESIGN
+=================================*/
+.card {
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+border-radius: 15px;
+padding: 15px;
+text-align: center;
+border: 1px solid rgba(255,255,255,0.2);
+transition: 0.3s;
+}
+.card:hover {
+box-shadow: 0 0 20px var(--accent-color);
+}
+
+/* ===============================
+IMAGE WRAPPER
+=================================*/
+.img-wrapper {
+width: 100%;
+height: 200px;
+overflow: hidden;
+border-radius: 10px;
+}
+.img-wrapper img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s ease, filter 0.5s ease;
+}
+/* ===============================
+TRANSFORMS
+=================================*/
+.zoom:hover img { transform: scale(1.3); }
+.rotate:hover img { transform: rotate(15deg); }
+.move:hover img { transform: translateY(-20px); }
+.skew:hover img { transform: skewX(10deg); }
+/* ===============================
+FILTERS
+=================================*/
+.blur:hover img { filter: blur(5px); }
+.sepia:hover img { filter: sepia(100%); }
+.invert:hover img { filter: invert(100%); }
+/* ===============================
+ANIMATIONS
+=================================*/
+.anim-pulse {
+animation: pulse 2s infinite;
+}
+@keyframes pulse {
+
+0% { transform: scale(1); }
+50% { transform: scale(1.05); box-shadow: 0 0 25px
+var(--accent-color); }
+100% { transform: scale(1); }
+}
+.anim-float {
+animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+0%,100% { transform: translateY(0); }
+50% { transform: translateY(-20px); }
+}
+.shake:hover {
+animation: shake 0.5s;
+}
+@keyframes shake {
+25% { transform: translateX(-5px); }
+50% { transform: translateX(5px); }
+75% { transform: translateX(-5px); }
+}
+/* ===============================
+3D FLIP EFFECT
+=================================*/
+.flip-card {
+perspective: 1000px;
+height: 250px;
+}
+.flip-inner {
+position: relative;
+width: 100%;
+height: 100%;
+transition: transform 0.8s;
+transform-style: preserve-3d;
+}
+.flip-card:hover .flip-inner {
+
+transform: rotateY(180deg);
+}
+.flip-front, .flip-back {
+position: absolute;
+width: 100%;
+height: 100%;
+backface-visibility: hidden;
+border-radius: 15px;
+}
+.flip-back {
+background: var(--accent-color);
+display: flex;
+align-items: center;
+justify-content: center;
+transform: rotateY(180deg);
+}
+/* ===============================
+MEDIA SECTION
+=================================*/
+video {
+width: 100%;
+border-radius: 10px;
+}
+audio {
+width: 90%;
+filter: invert(100%);
+}
+</style>
+</head>
+<body>
+<h1>Mastering Image Properties</h1>
+<div class="grid-container">
+
+<div class="card zoom">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?1">
+</div>
+<p>Scale (Zoom)</p>
+</div>
+<div class="card move">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?2">
+</div>
+<p>Translate</p>
+</div>
+<div class="card rotate">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?3">
+</div>
+<p>Rotate</p>
+</div>
+<div class="card blur">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?4">
+</div>
+<p>Blur</p>
+</div>
+<div class="card anim-pulse">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?5">
+</div>
+<p>Pulse Animation</p>
+</div>
+<div class="card anim-float">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?6">
+</div>
+
+<p>Float Animation</p>
+</div>
+<div class="card shake">
+<div class="img-wrapper">
+<img src="https://picsum.photos/500/300?7">
+</div>
+<p>Shake</p>
+</div>
+<div class="flip-card">
+<div class="flip-inner">
+<div class="flip-front">
+<div class="img-wrapper" style="height:100%;">
+<img src="https://picsum.photos/500/300?8">
+</div>
+</div>
+<div class="flip-back">
+<h3>3D Flip Effect</h3>
+</div>
+</div>
+</div>
+</div>
+<h2>Media Integration</h2>
+<div class="grid-container">
+<div class="card">
+<video controls>
+<source src="https://www.w3schools.com/html/mov_bbb.mp4"
+type="video/mp4">
+</video>
+<p>Video Player</p>
+</div>
+<div class="card">
+<audio controls>
+
+<source src="https://www.w3schools.com/html/horse.mp3"
+type="audio/mpeg">
+</audio>
+<p>Audio Player</p>
+</div>
+</div>
+</body>
+</html>

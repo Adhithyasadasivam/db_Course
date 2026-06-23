@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Practice</title>
+<script>
+// Normal Function
+function add(a, b) {
+console.log(a + b);
+}
+add(4, 5);
+// Arrow Function
+let addArrow = () => 4 + 5;
+console.log(addArrow());
+
+// Array Example
+let array1 = [45, 67, 78];
+let tot = 0;
+// forEach with normal function
+array1.forEach(function (v) {
+tot += v;
+});
+console.log("Total using function:", tot);
+
+// Reset total for arrow function example
+tot = 0;
+// forEach with arrow function
+array1.forEach((v) => {
+
+tot += v;
+});
+console.log("Total using arrow:", tot);
+
+// map with normal function
+let array2 = array1.map(function (v) {
+return v * 10;
+});
+
+// map with arrow function
+let array3 = array1.map((v) => {
+return v * 10;
+});
+console.log(array2);
+console.log(array3);
+
+// Object Array
+let obj = [
+{ name: "Aadhii", roll: 1 },
+{ name: "Putta", roll: 29 }
+];
+let obj_names = obj.map((v) => v.name);
+console.log(obj_names);
+
+// forEach with object
+obj.forEach(v => console.log(v.name + " " + v.roll));
+</script>
+</head>
+<body>
+</body>
+</html>

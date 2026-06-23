@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>String Methods </title>
+<script>
+let str1 = "Aadhithya, sadhasivam , Putta , saranya , meenu ";
+console.log(str1);
+console.log("Length:", str1.length);
+
+// substring
+let str2 = str1.substring(4, 6);
+console.log("substring:", str2);
+// slice
+let str3 = str1.slice(4, 7);
+console.log("slice:", str3);
+// substr (deprecated but works)
+let str4 = str1.substr(4, 7);
+console.log("substr:", str4);
+
+// trim methods
+let str5 = " java sctript ";
+console.log("Original length:", str5.length);
+let str6 = str5.trim();
+console.log("trim:", str6);
+let str7 = str5.trimStart();
+console.log("trimStart:", str7);
+let str8 = str5.trimEnd();
+console.log("trimEnd:", str8);
+
+// padding
+let str9 = "java";
+let str10 = str9.padEnd(10, "A");
+console.log("padEnd:", str10);
+let str11 = str9.padStart(10, "A");
+console.log("padStart:", str11);
+
+// replace
+let str12 = "Adhi, Sadha , aadhi , saru, meena ,Indhu ";
+let str13 = str12.replace("Ilakkiya", "Devi");
+console.log("replace:", str13);
+let str14 = str12.replaceAll("Jo", "meena");
+console.log("replaceAll:", str14);
+
+// charAt & charCodeAt
+let str15 = str12.charAt(8);
+console.log("charAt:", str15);
+let str16 = str12.charCodeAt(8);
+console.log("charCodeAt:", str16);
+
+// upper & lower
+let str17 = "java SCRIPT";
+console.log(str17.toUpperCase());
+console.log(str17.toLowerCase());
+
+// concat
+let str18 = str17.concat(str15, str16);
+console.log("concat:", str18);
+console.log("concat length:", str18.length);
+
+// split
+let array1 = str12.split("r");
+console.log("split:", array1);
+</script>
+</head>
+<body>
+<h2>Check Console Output</h2>
+</body>
+</html>

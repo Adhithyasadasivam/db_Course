@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inline Block </title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:20px;
+background:#f4f4f4;
+}
+
+h2{
+margin-top:40px;
+border-bottom:2px solid #333;
+padding-bottom:5px;
+}
+
+/* -------------------------
+1. BASIC INLINE BLOCK BOXES
+--------------------------*/
+.box{
+display:inline-block;
+width:150px;
+height:100px;
+background:#4CAF50;
+color:white;
+text-align:center;
+line-height:100px;
+margin:10px;
+font-weight:bold;
+}
+
+/* -------------------------
+2. INLINE BLOCK NAVIGATION
+--------------------------*/
+nav ul{
+padding:0;
+margin:0;
+}
+
+nav ul li{
+display:inline-block;
+background:#333;
+margin:5px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+padding:10px 20px;
+display:inline-block;
+}
+
+/* -------------------------
+3. INLINE BLOCK IMAGE GALLERY
+--------------------------*/
+.gallery img{
+display:inline-block;
+width:200px;
+height:150px;
+margin:10px;
+border-radius:6px;
+border:3px solid #ddd;
+}
+
+/* -------------------------
+4. INLINE BLOCK FORM
+--------------------------*/
+.form-group{
+display:inline-block;
+margin:10px;
+}
+
+input{
+padding:8px;
+width:180px;
+}
+
+/* -------------------------
+5. INLINE BLOCK CARD LAYOUT
+--------------------------*/
+.card{
+display:inline-block;
+width:220px;
+background:white;
+margin:15px;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+vertical-align:top;
+}
+
+.card img{
+width:100%;
+border-radius:6px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Display Inline Block </h1>
+
+<!-- 1 BASIC BOX -->
+<h2>1. Inline Block Boxes</h2>
+
+<div class="box">Box1</div>
+<div class="box">Box2</div>
+<div class="box">Box3</div>
+<div class="box">Box4</div>
+
+<!-- 2 NAVIGATION -->
+<h2>2. Inline Block Navigation Menu</h2>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<!-- 3 IMAGE GALLERY -->
+<h2>3. Inline Block Image Gallery</h2>
+
+<div class="gallery">
+<img src="https://picsum.photos/200/150?1">
+<img src="https://picsum.photos/200/150?2">
+<img src="https://picsum.photos/200/150?3">
+<img src="https://picsum.photos/200/150?4">
+</div>
+
+<!-- 4 FORM -->
+<h2>4. Inline Block Form Fields</h2>
+
+<div class="form-group">
+<label>Name</label><br>
+<input type="text">
+</div>
+
+<div class="form-group">
+<label>Email</label><br>
+<input type="email">
+</div>
+
+<div class="form-group">
+<label>Phone</label><br>
+<input type="text">
+</div>
+
+<!-- 5 CARD LAYOUT -->
+<h2>5. Inline Block Card Layout</h2>
+
+<div class="card">
+<img src="https://picsum.photos/200/120?5">
+<h3>Card 1</h3>
+<p>This is a simple card layout using inline block.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/200/120?6">
+<h3>Card 2</h3>
+<p>Multiple cards appear side by side.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/200/120?7">
+<h3>Card 3</h3>
+<p>Inline block is used before flexbox existed.</p>
+</div>
+
+</body>
+</html>

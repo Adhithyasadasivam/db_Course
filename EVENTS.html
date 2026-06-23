@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event </title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#74ebd5,#9face6);
+margin:0;
+padding:0;
+}
+/* Container Alignment */
+.container{
+width: 500px;
+margin: 50px auto;
+background: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+text-align: center;
+}
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+background:#4CAF50;
+
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+button:hover{
+background:#2e7d32;
+}
+input{
+padding:10px;
+margin:10px;
+width:80%;
+}
+#div_el{
+width:200px;
+height:200px;
+background:aqua;
+margin:20px auto;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:10px;
+}
+</style>
+<script>
+function win(){
+alert("Window Loaded");
+}
+function clicked(){
+alert("Hello");
+}
+function dblclick(){
+alert("Double Click");
+}
+
+function changed(){
+alert("Input Changed");
+}
+function mover(){
+alert("Mouse Over Label");
+}
+</script>
+</head>
+<body onload="win()">
+<div class="container">
+<h2>Event </h2>
+<button onclick="clicked()">Click Here</button>
+<button ondblclick="dblclick()">Double Click</button>
+<br>
+<input onchange="changed()" type="text" placeholder="onchange">
+<input onblur="changed()" type="text" placeholder="onblur">
+<br>
+<label onmouseover="mover()">Hover Me</label>
+<div id="div_el">Hover Box</div>
+<button id="button">JS Event Button</button>
+</div>
+<script>
+var btn1 = document.getElementById("button");
+var div1 = document.getElementById("div_el");
+
+btn1.addEventListener("click", function(){
+alert("Button Clicked");
+});
+btn1.addEventListener("mouseout", function(){
+alert("Mouse Out from Button");
+});
+div1.addEventListener("mouseover", function(){
+alert("Mouse Over Div");
+});
+</script>
+</body>
+</html>

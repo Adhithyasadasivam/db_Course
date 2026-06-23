@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<script>
+
+console.log(5+6);
+alert("haii");
+
+document.writeln("hello ");
+document.writeln(5+6);
+// element output document.getElementById("demo").innerHTML="hello java script"; // document.getElementById("demo") // document.getElementsByClassName("demo_class") // document.getElementsByName("") // document.querySelector("#demo") // select element with id demo // document.querySelector(".demo_class") // select element with class demo // document.querySelectorAll("p")
+
+// DOM actions after page load
+window.onload = function(){
+
+    // change paragraph text
+    document.getElementById("demo").innerHTML = "Hello JavaScript";
+
+    // change image source
+    // document.getElementById("img_element").setAttribute("src","bw1.jpg");
+
+    // print image src in console
+    console.log(document.getElementById("img_element").getAttribute("src"));
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<p id="demo"></p>
+
+<h1 class="demo_class">hello world</h1>
+
+<!-- Image with ID -->
+<img id="img_element" 
+src="https://supertails.com/cdn/shop/articles/indian-parrot_905855fc-e32a-444b-9965-203d5ab678c6.jpg?v=1742204056" width="200"
+width="200">
+
+</body>
+</html>

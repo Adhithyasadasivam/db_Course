@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Object and Array </title>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+// Object Creation
+const obj = {
+roll: 1,
+student_name: "adhithya",
+student_lastname: "sadasivam",
+fullName: function () {
+return this.student_name + " " + this.student_lastname;
+}
+};
+// Adding new property
+obj.age = 23;
+console.log("Object:", obj);
+let var1 = "dtrrtfg"; // proper declaration
+// Modify object value
+
+obj.roll = 1;
+console.log(obj.roll);
+console.log(obj["roll"]);
+console.log(obj.fullName());
+alert(obj.student_name);
+// Array Creation
+let array1 = [1, "sadasivam", true, null];
+console.log(array1[1]);
+// Modify array
+array1[1] = "adhithya";
+array1[6] = 1; // creates empty slots
+console.log("Array1:", array1);
+// Loop
+for (let i = 0; i < array1.length; i++) {
+console.log(array1[i]);
+}
+// Array using constructor
+let array2 = new Array("aadhi", 1, true);
+console.log("Array2:", array2);
+// Display in HTML
+document.getElementById("demo").innerText =
+"Student: " + obj.fullName() +
+" | Roll: " + obj.roll +
+" | Array: " + array1;
+});
+</script>
+</head>
+<body>
+<h2>JavaScript Object & Array Demo</h2>
+<p id="demo"></p>
+</body>
+</html>
